@@ -1,0 +1,10 @@
+{"at":0,"kind":"volume","record":{"volume":"A","primary":"x","secondary":"y","term":1}}
+{"at":0,"kind":"volume","record":{"volume":"B","primary":"x","secondary":"y","term":1}}
+{"at":1,"kind":"write","record":{"volume":"A","controller":"x","id":"a1","block":0,"text":"x","mode":"buffered"}}
+{"at":2,"kind":"mirrored","record":{"volume":"A","seq":1,"source_term":1,"text":"x"}}
+{"at":3,"kind":"promote","record":{"volume":"A","primary":"y","term":2,"known":[]}}
+{"at":4,"kind":"read","record":{"volume":"A","block":0}}
+{"at":5,"kind":"write","record":{"volume":"B","controller":"x","id":"b1","block":0,"text":"b","mode":"direct"}}
+{"at":6,"kind":"media","record":{"volume":"B","seq":1,"source_term":1,"text":"b"}}
+{"at":7,"kind":"media","record":{"volume":"A","seq":1,"source_term":1,"text":"x"}}
+{"at":8,"kind":"inspect","record":{"volume":"A"}}

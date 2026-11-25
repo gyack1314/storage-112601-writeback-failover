@@ -1,0 +1,14 @@
+{"at":0,"kind":"volume","record":{"volume":"scratch","primary":"A","secondary":"B","term":1}}
+{"at":1,"kind":"write","record":{"volume":"scratch","controller":"A","id":"w1","block":0,"text":"old","mode":"buffered"}}
+{"at":2,"kind":"mirrored","record":{"volume":"scratch","seq":1,"source_term":1,"text":"old"}}
+{"at":3,"kind":"flush","record":{"volume":"scratch","id":"f","through":1}}
+{"at":4,"kind":"write","record":{"volume":"scratch","controller":"A","id":"w2","block":0,"text":"new","mode":"buffered"}}
+{"at":5,"kind":"mirrored","record":{"volume":"scratch","seq":2,"source_term":1,"text":"new"}}
+{"at":6,"kind":"promote","record":{"volume":"scratch","primary":"B","term":2,"known":[1,2]}}
+{"at":7,"kind":"media","record":{"volume":"scratch","seq":1,"source_term":1,"text":"old"}}
+{"at":8,"kind":"read","record":{"volume":"scratch","block":0,"flush":"f"}}
+{"at":9,"kind":"read","record":{"volume":"scratch","block":0}}
+{"at":10,"kind":"write","record":{"volume":"scratch","controller":"A","id":"legacy","block":0,"text":"invalid","mode":"direct"}}
+{"at":11,"kind":"restart","record":{"controller":"B"}}
+{"at":12,"kind":"write","record":{"volume":"scratch","controller":"B","id":"w2","block":0,"text":"new","mode":"buffered"}}
+{"at":13,"kind":"inspect","record":{"volume":"scratch"}}
